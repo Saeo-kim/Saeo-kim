@@ -23,6 +23,4 @@ I build small things end to end, and I write down what broke on the way.
 
 ## Notes
 
-- English vocabulary notes (Korean): [blog.naver.com/gringang](https://blog.naver.com/gringang)
-
 Most repositories here are learning projects that I keep public on purpose. If something is described as unfinished, it is unfinished.
