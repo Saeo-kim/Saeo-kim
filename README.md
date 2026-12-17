@@ -23,6 +23,4 @@ I build small things end to end, and I write down what broke on the way.
 
 ## Notes
 
-I keep a Korean technical blog where I write the long version of what I run into: [gringang.tistory.com](https://gringang.tistory.com)
-
 Most repositories here are learning projects that I keep public on purpose. If something is described as unfinished, it is unfinished.
